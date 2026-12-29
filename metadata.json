@@ -1,0 +1,6 @@
+{
+  "name": "Relay",
+  "description": "Real-time team and room chat app with channels, direct messages, reactions, and Supabase persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

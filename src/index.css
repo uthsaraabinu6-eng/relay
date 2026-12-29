@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: Helvetica, Arial, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-sans: Helvetica, Arial, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-fb-blue: #1877f2;
+  --color-fb-blue-hover: #166fe5;
+  --color-fb-green: #42b72a;
+  --color-fb-green-hover: #36a420;
+  --color-fb-bg: #f0f2f5;
+  --color-fb-text: #050505;
+  --color-fb-muted: #65676b;
+  --color-fb-divider: #ced0d4;
+  --color-fb-surface-alt: #e4e6eb;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    font-family: Helvetica, Arial, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: #f0f2f5;
+    color: #050505;
+  }
+}
+
+.fb-card {
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.fb-header-shadow {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+}
+
+.fb-login-card-shadow {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1), 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.yc-scroll::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.yc-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.yc-scroll::-webkit-scrollbar-thumb {
+  background-color: rgba(101, 103, 107, 0.28);
+  border-radius: 9999px;
+}
+
+.yc-scroll::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(101, 103, 107, 0.45);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

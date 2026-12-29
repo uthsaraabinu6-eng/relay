@@ -1,0 +1,41 @@
+{
+  "users": {},
+  "sessions": {},
+  "posts": [],
+  "comments": [],
+  "stories": [],
+  "notifications": [],
+  "rooms": [
+    {
+      "id": "general",
+      "slug": "general",
+      "name": "Youth Chat Lounge",
+      "description": "Hang out, share updates, and meet everyone in Youth Chat.",
+      "kind": "channel",
+      "memberIds": [],
+      "createdBy": "system",
+      "createdAt": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "announcements",
+      "slug": "announcements",
+      "name": "Announcements",
+      "description": "Community updates and featured highlights.",
+      "kind": "channel",
+      "memberIds": [],
+      "createdBy": "system",
+      "createdAt": "1970-01-01T00:00:01.000Z"
+    },
+    {
+      "id": "study-help",
+      "slug": "study-help",
+      "name": "Study & Tech",
+      "description": "Share notes, questions, and helpful links.",
+      "kind": "channel",
+      "memberIds": [],
+      "createdBy": "system",
+      "createdAt": "1970-01-01T00:00:02.000Z"
+    }
+  ],
+  "messages": []
+}
